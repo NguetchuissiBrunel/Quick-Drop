@@ -1,8 +1,8 @@
-# DeliveryPro - Application de Livraison pour Livreurs 🛵
+# Application de Livraison pour Livreurs
 
-Bienvenue sur **DeliveryPro**, une application mobile moderne et performante conçue pour les livreurs. Cette application permet de gérer les livraisons, suivre les itinéraires, et consulter les statistiques de performance, le tout avec une interface utilisateur premium et ergonomique.
+application mobile moderne et performante conçue pour les livreurs. Cette application permet de gérer les livraisons, suivre les itinéraires, et consulter les statistiques de performance, le tout avec une interface utilisateur premium et ergonomique.
 
-## 📱 Fonctionnalités Principales
+##  Fonctionnalités Principales
 
 *   **Tableau de Bord Intuitif** : Vue d'ensemble des livraisons disponibles, en cours et terminées.
 *   **Carte Interactive** : Visualisation en temps réel des livraisons et de la position du livreur (basée sur `react-native-maps`).
@@ -13,7 +13,7 @@ Bienvenue sur **DeliveryPro**, une application mobile moderne et performante con
 *   **Multilingue** : Support complet du Français 🇫🇷 et de l'Anglais 🇬🇧.
 *   **Données Localisées** : Contexte adapté au Cameroun (Yaoundé) pour les démos.
 
-## 🛠 Stack Technique
+## Stack Technique
 
 Ce projet est construit avec les dernières technologies de l'écosystème React Native :
 
@@ -25,7 +25,7 @@ Ce projet est construit avec les dernières technologies de l'écosystème React
 *   **Internationalisation** : `i18next` et `react-i18next`.
 *   **Stockage** : `AsyncStorage` pour la persistance des données locales.
 
-## 🚀 Installation et Démarrage
+##  Installation et Démarrage
 
 Suivez ces étapes pour lancer le projet sur votre machine :
 
@@ -45,7 +45,7 @@ Suivez ces étapes pour lancer le projet sur votre machine :
     *   Téléchargez l'application **Expo Go** sur votre téléphone (Android ou iOS).
     *   Scannez le QR code affiché dans le terminal.
 
-## 📂 Structure du Projet
+##  Structure du Projet
 
 *   `app/` : Pages et navigation (Expo Router).
     *   `(tabs)/` : Écrans principaux (Accueil, Carte, Notifications, Historique, Profil).
@@ -65,6 +65,3 @@ Vous pouvez vous connecter avec les identifiants de test suivants (pré-remplis)
 *   **Email** : `franck@delivery.com`
 *   **Mot de passe** : `password123`
 
-## ✨ Auteur
-
-Développé avec passion pour offrir la meilleure expérience aux livreurs.
